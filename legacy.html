@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kingdom Arc Legacy | Christian Family Office</title>
+<meta name="description" content="Kingdom Arc Legacy is the Christian family office of Kingdom Arc: it structures, protects and deploys generational wealth across 12 sectors, anchored in biblical stewardship.">
+<link rel="icon" href="img/legacy-crest-sm.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090e1a;--navy:#0d1424;--navy2:#141d33;--gold:#c9a24e;--gold2:#e2bf6e;--cream:#f8f6f2;--ink:#121829;--mute:#5d6373;--line:rgba(201,162,78,.28);--green:#1f5a43}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font:16px/1.7 Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.15}
+h2{font-size:clamp(30px,4vw,46px)}h2 em{font-style:normal;color:var(--gold)}
+.in{max-width:1180px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(64px,9vw,110px) 0}.center{text-align:center}
+.kick{font:600 11.5px Inter;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.lead{font-size:17.5px;color:var(--mute);max-width:760px;margin:16px auto 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;font:600 12px Inter;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold2);transition:background .2s,color .2s;cursor:pointer;background:none}
+.btn:hover,.btn.solid{background:var(--gold);color:var(--bg)}
+.dark{background:linear-gradient(180deg,#0d1424,#141d33);color:#e9e6df}.dark h2,.dark h3{color:#fff}.dark .lead,.dark p{color:#b9bfcc}
+header{position:sticky;top:0;z-index:50;background:rgba(9,14,26,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:18px;max-width:1400px}
+.brand{display:flex;align-items:center;gap:12px;white-space:nowrap}.brand img{width:46px}
+.brand b{display:block;font:600 17px/1.1 "Playfair Display",serif;letter-spacing:.06em;color:#fff}
+.brand small{display:block;font:600 9.5px Inter;letter-spacing:.34em;text-transform:uppercase;color:var(--gold2);margin-top:3px}
+.links{display:flex;gap:22px;font:500 11.5px Inter;letter-spacing:.14em;text-transform:uppercase;color:#a9aebd;white-space:nowrap}
+.links a:hover,.links a.on{color:var(--gold2)}
+.rt{display:flex;gap:12px;align-items:center}
+.burger{display:none;background:none;border:0;padding:10px;cursor:pointer}.burger span{display:block;width:24px;height:2px;background:var(--gold2);margin:5px 0}
+@media(max-width:1060px){.links{display:none}.burger{display:block}header.open .links{display:flex;position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;background:rgba(9,14,26,.98);border-bottom:1px solid var(--line)}header.open .links a{padding:14px 24px}}
+@media(max-width:640px){.rt .btn{display:none}}
+.hero{min-height:82vh;display:grid;align-items:center;padding:90px 0;background:linear-gradient(100deg,rgba(9,14,26,.94) 30%,rgba(9,14,26,.55)),url(img/legacy-hero.jpg) center/cover;color:#fff}
+.hero .grid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,74px)}.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{color:#cfd3de;font-size:18px;max-width:600px;margin:22px 0 32px}
+.hero .over{font:600 11.5px Inter;letter-spacing:.26em;text-transform:uppercase;color:var(--gold2);margin-bottom:18px}
+.hero .crest{width:min(340px,80%);margin:auto;filter:drop-shadow(0 20px 50px rgba(0,0,0,.55))}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.hero .crest{width:200px;order:-1;margin:0}}
+.arms{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:46px;text-align:left}
+.arm{background:#fff;border:1px solid #ebe4d4;border-top:3px solid var(--gold);padding:32px}
+.arm small{font:600 10.5px Inter;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}.arm h3{font-size:26px;margin:6px 0 10px}.arm p{color:var(--mute);font-size:15px}
+.arm a{display:inline-block;margin-top:16px;font:600 11.5px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--green);border-bottom:1px solid var(--green)}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:46px;background:var(--line);border:1px solid var(--line);text-align:left}
+.g3 div{background:var(--navy);padding:34px 28px}.g3 h3{font-size:22px;margin-bottom:8px}.g3 p{font-size:14.5px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,70px);align-items:center}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.caps{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:46px}
+.cap{background:#fff;border:1px solid #ebe4d4;padding:28px}
+.cap .n{font:600 13px Inter;color:var(--gold);letter-spacing:.1em}.cap h3{font-size:21px;margin:4px 0 10px}
+.cap ul{list-style:none;color:var(--mute);font-size:14.5px}.cap li{padding:6px 0 6px 18px;position:relative;border-top:1px solid #f0ebe0}.cap li:before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:36px}
+.chips span{border:1px solid var(--line);padding:10px 18px;font-size:14px;color:#e9e6df;background:rgba(201,162,78,.05)}
+.mand{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px;text-align:left}
+.mand div{background:#fff;border:1px solid #ebe4d4;padding:26px}
+.mand .tag{display:flex;justify-content:space-between;font:600 10.5px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.mand .tag b{color:var(--green)}.mand h3{font-size:19px;margin-bottom:8px}.mand p{font-size:14px;color:var(--mute)}
+.cos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px;text-align:left}
+.cos div{border:1px solid var(--line);padding:22px;background:rgba(255,255,255,.02)}.cos h3{font-size:18px;margin-bottom:6px}.cos small{display:block;font:600 10px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}.cos p{font-size:13.5px}
+.prin{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:40px}
+.prin div{border-left:3px solid var(--gold);padding:6px 0 6px 22px}.prin h3{font-size:20px;margin-bottom:6px}.prin p{color:var(--mute);font-size:15px}
+.quote{font:italic 600 clamp(20px,2.6vw,28px)/1.45 "Playfair Display",serif;color:var(--green);max-width:860px;margin:46px auto 0;text-align:center}
+.who{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px;text-align:left}
+.who div{background:#fff;border:1px solid #ebe4d4;padding:22px}.who h3{font-size:17px;margin-bottom:6px}.who p{font-size:13.5px;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px;text-align:left}
+.steps div{border:1px solid var(--line);padding:24px}.steps b{font:600 28px "Playfair Display",serif;color:var(--gold2)}.steps h3{font-size:19px;margin:6px 0}
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;margin-top:40px;text-align:left;align-items:start}
+.box{background:rgba(201,162,78,.06);border:1px solid var(--line);padding:30px}
+.box h3{font-size:22px;margin-bottom:10px}.box a.mail{font:600 20px Inter;color:var(--gold2)}
+.disc{background:#060a13;color:#8d93a3;font-size:12.5px;line-height:1.7;padding:40px 0}
+.disc p+p{margin-top:12px}
+footer{background:#060a13;border-top:1px solid rgba(255,255,255,.06);color:#9aa1b0;padding:34px 0;font-size:13px}
+footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}footer a{color:var(--gold2)}
+@media(max-width:960px){.arms,.split,.caps,.contact{grid-template-columns:1fr}.g3,.mand,.steps{grid-template-columns:1fr}.cos,.who{grid-template-columns:1fr 1fr}.prin{grid-template-columns:1fr}}
+@media(max-width:560px){.cos,.who{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="in nav">
+  <a class="brand" href="/"><img src="img/legacy-crest-sm.webp" alt="Kingdom Arc Legacy crest"><div><b>Kingdom Arc</b><small>Legacy · Family Office</small></div></a>
+  <nav class="links" onclick="this.closest('header').classList.remove('open')"><a href="/">Ministries</a><a href="#about">About</a><a href="#services">Services</a><a href="#sectors">Sectors</a><a href="#projects">Projects</a><a href="#companies">Companies</a><a href="#contact">Contact</a></nav>
+  <div class="rt"><a class="btn" href="#contact">Private briefing</a></div>
+  <button class="burger" type="button" aria-label="Menu" onclick="this.closest('header').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<section class="hero"><div class="in grid">
+  <div>
+    <div class="over">Christian Family Office · Ministry Platform · Kingdom Builders</div>
+    <h1>Faith. Family. <em>Legacy builders.</em> Lasting impact.</h1>
+    <p>Kingdom Arc Legacy is a Christian family office that structures, protects and deploys generational wealth while equipping leaders and communities for lasting Kingdom impact.</p>
+    <div class="cta"><a class="btn solid" href="#contact">Request a private briefing</a><a class="btn" href="#services">View our services</a></div>
+  </div>
+  <img class="crest" src="img/legacy-crest.webp" alt="Kingdom Arc Legacy crest">
+</div></section>
+
+<section class="sec center" id="about"><div class="in">
+  <div class="kick">Who we are</div><h2>One covering. <em>Two arms.</em></h2>
+  <p class="lead">Kingdom Arc operates under one spiritual and pastoral covering with two distinct arms: a global family office that structures and deploys generational capital, and a faith-based ministry that equips leaders and communities for lasting Kingdom impact.</p>
+  <div class="arms">
+    <div class="arm"><small>Family office</small><h3>Kingdom Arc Legacy</h3><p>Structures, protects and deploys capital across 12 strategic sectors and six continents, serving founders, dynastic families, ultra-high-net-worth individuals and sovereign partners with trusted advisory and deal architecture.</p><a href="#services">Explore legacy services</a></div>
+    <div class="arm"><small>Nonprofit ministry</small><h3>Kingdom Arc Ministries</h3><p>Equips pastors, marketplace leaders and mission-driven innovators through leadership development, Faithonomics training and global outreach. It is the spiritual anchor of the entire ecosystem.</p><a href="/">Visit the ministry</a></div>
+  </div>
+</div></section>
+
+<section class="sec dark center"><div class="in">
+  <div class="kick">Our foundation</div><h2>Three pillars behind <em>every engagement.</em></h2>
+  <p class="lead">Every engagement is governed by the same architecture: protecting capital, enforcing governance and aligning with purpose.</p>
+  <div class="g3">
+    <div><h3>Capital stewardship</h3><p>Downside protection and long-term compounding before pursuing upside.</p></div>
+    <div><h3>Covenant &amp; governance</h3><p>Master holding architecture with non-circumvention and deal safeguards.</p></div>
+    <div><h3>Kingdom alignment</h3><p>Faith, philanthropy and generational impact embedded in every engagement.</p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="services"><div class="in">
+  <div class="split">
+    <div><div class="kick">Advisory services</div><h2>One platform. <em>Every capability your capital needs.</em></h2>
+      <p class="lead" style="margin-left:0">From family office governance to cross-border execution, Kingdom Arc provides strategic advisory infrastructure for complex wealth across multiple jurisdictions, for clients whose needs go beyond conventional advisory.</p></div>
+    <img src="img/legacy-columns.jpg" alt="Classical marble columns" loading="lazy">
+  </div>
+  <div class="caps">
+    <div class="cap"><div class="n">01</div><h3>Family office &amp; governance</h3><ul><li>Structuring holdings, SPVs, trusts and foundations across jurisdictions</li><li>Capital allocation framework design, risk governance and participation policy</li><li>Succession, legacy and faith-aligned philanthropy, with your existing advisors</li></ul></div>
+    <div class="cap"><div class="n">02</div><h3>Capital formation &amp; structured finance</h3><ul><li>Real estate and infrastructure capital stacks: equity, mezzanine, senior debt and hybrid instruments</li><li>Private credit and special situations financing for operators and developers</li><li>Co-GP and co-participation structures with sovereign counterparts and vetted sponsors</li></ul></div>
+    <div class="cap"><div class="n">03</div><h3>Digital infrastructure, fintech &amp; blockchain</h3><ul><li>Digital assets, tokenized securities and compliant blockchain infrastructure</li><li>Web3 and SocialFi strategy merging community, philanthropy and financial inclusion</li><li>Partnership, licensing and ecosystem strategy for digital rails</li></ul></div>
+    <div class="cap"><div class="n">04</div><h3>AI, robotics &amp; automation</h3><ul><li>Applied AI, machine learning infrastructure and autonomous systems</li><li>Partnerships with robotics and automation companies</li><li>AI governance and responsible deployment strategy</li></ul></div>
+    <div class="cap"><div class="n">05</div><h3>Biotech &amp; health innovation</h3><ul><li>Biotech ventures in diagnostics, therapeutics and longevity science</li><li>Cross-border partnerships with research institutions and health tech platforms</li><li>Health design connecting preventive care and underserved communities</li></ul></div>
+    <div class="cap"><div class="n">06</div><h3>Strategic intelligence &amp; cross-border execution</h3><ul><li>Corporate intelligence, diligence and independent deal review</li><li>Facilitation with government, NGO and institutional counterparties where legally permitted</li><li>PPPs, concessions and special economic zones</li></ul></div>
+    <div class="cap"><div class="n">07</div><h3>Impact, philanthropy &amp; legacy</h3><ul><li>Impact design connecting real assets, education and digital giving rails to measurable outcomes</li><li>Foundation and mission fund structuring with transparent reporting</li><li>Next-generation education in stewardship and generational wealth governance</li></ul></div>
+    <div class="cap"><div class="n">08</div><h3>Gold platforms</h3><ul><li>Plant-first upgrades of legacy operations to 90–95% recovery, mercury free, with gravity and CIL/CIP technology</li><li>Modular hubs from 100 TPD pilots to 1,000+ TPD operations</li><li>Compliant gold-backed digital instruments linked to audited production</li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec dark center" id="sectors"><div class="in">
+  <div class="kick">Strategic sectors</div><h2>12 sectors. <em>One integrated platform.</em></h2>
+  <p class="lead">Advisory expertise across the sectors that drive long-term wealth stewardship, systemic resilience and generational impact.</p>
+  <div class="chips"><span>Real Estate &amp; Structured Finance</span><span>Hospitality &amp; Lifestyle</span><span>Fintech &amp; Financial Services</span><span>Digital Assets &amp; Blockchain</span><span>Corporate Intelligence &amp; Special Situations</span><span>Healthcare &amp; Diagnostics</span><span>Alternative Energy &amp; Transition Assets</span><span>Commodities &amp; Real Assets</span><span>Metals &amp; Mining</span><span>Infrastructure &amp; PPPs</span><span>Media, Sports &amp; Entertainment</span><span>Cross-Border Development</span></div>
+</div></section>
+
+<section class="sec center" id="projects"><div class="in">
+  <div class="kick">Projects &amp; mandates</div><h2>Where capital <em>meets conviction.</em></h2>
+  <p class="lead">Anonymized mandates that show how we advise across multi-jurisdictional, multi-sector opportunities, always with aligned values and institutional discipline.</p>
+  <div class="mand">
+    <div><div class="tag">Global <b>Active</b></div><h3>Faith-anchored digital giving ecosystem</h3><p>Philcoin, PhilApp and Faithonomics redefining giving, education and community engagement across 100+ nations on transparent blockchain rails.</p></div>
+    <div><div class="tag">Latin America, Africa, Asia <b>Structuring</b></div><h3>Cross-border social infrastructure platform</h3><p>Clinics, diagnostics and essential services layered with energy, connectivity and digital identity in underserved markets.</p></div>
+    <div><div class="tag">Middle East &amp; Mediterranean <b>Advisory</b></div><h3>Mission-aligned hospitality &amp; destinations</h3><p>Masterplans with branded residences, wellness and programming for UHNW families and faith-based gatherings.</p></div>
+    <div><div class="tag">North America &amp; emerging markets <b>Active</b></div><h3>Special situations energy &amp; transition vehicle</h3><p>Transition-critical assets structured with downside protection, offtake partnerships and long-dated supply agreements.</p></div>
+    <div><div class="tag">Global <b>Structuring</b></div><h3>Media &amp; social impact IP portfolio</h3><p>Content, media IP and sports properties that integrate storytelling, community activation and digital giving rails.</p></div>
+    <div><div class="tag">Africa &amp; Middle East <b>Advisory</b></div><h3>Sovereign infrastructure concession</h3><p>A long-dated concession framework for transportation and logistics with calibrated risk transfer between sovereign and private participants.</p></div>
+  </div>
+</div></section>
+
+<section class="sec dark center" id="companies"><div class="in">
+  <div class="kick">Operating ecosystem</div><h2>The Kingdom Arc <em>group of companies.</em></h2>
+  <div class="cos">
+    <div><small>Blockchain</small><h3>Philcoin</h3><p>Award-winning ecosystem for digital giving, education and community across 100+ nations.</p></div>
+    <div><small>Give to earn</small><h3>PhilSocial · Givet</h3><p>The social platform connecting communities through rewards and transparent philanthropy.</p></div>
+    <div><small>Faith &amp; finance</small><h3>Faithonomics</h3><p>Biblical principles for wealth building and generational impact.</p></div>
+    <div><small>Private equity</small><h3>One Eleven Capital Group</h3><p>Partnering with founders and operators in values-aligned opportunities.</p></div>
+    <div><small>Healthcare</small><h3>Eden Health Clinics</h3><p>Accessible, community-based clinical and diagnostic services.</p></div>
+    <div><small>Construction</small><h3>Arc One Builders</h3><p>Design-build delivery for Kingdom Arc developments and partners.</p></div>
+    <div><small>Software</small><h3>WeBuildTech.io</h3><p>Blockchain, AI and next-generation web platforms for mission-aligned ventures.</p></div>
+    <div><small>Real estate</small><h3>Eden Legacy Properties</h3><p>Core residential and strategic properties.</p></div>
+    <div><small>Hospitality</small><h3>El Nodo Café</h3><p>Café culture blended with Kingdom-driven gatherings and neighborhood impact.</p></div>
+    <div><small>Impact</small><h3>Sovereign Impact Partners</h3><p>Strategic stakes in renewable energy, funds, sports IP and health ventures.</p></div>
+    <div><small>Energy</small><h3>ARC Renewables</h3><p>Solar and sustainable infrastructure across key growth markets.</p></div>
+    <div><small>Sports</small><h3>Court Kingz</h3><p>Basketball, media and live events that reach communities.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="in">
+  <div class="split">
+    <img src="img/legacy-pen.jpg" alt="Gold fountain pen on paper" loading="lazy">
+    <div><div class="kick">Wisdom that guides our stewardship</div><h2>Entrusted, <em>not owned.</em></h2>
+      <p class="lead" style="margin-left:0">Scripture teaches that wealth, influence and opportunity are entrusted, not owned, and that wise stewards plan diligently, give generously and think in generations, not quarters.</p>
+      <div class="prin" style="grid-template-columns:1fr">
+        <div><h3>Honoring God with wealth</h3><p>True prosperity begins with honoring the Lord with our first and best (Proverbs 3:5–6, 9–10).</p></div>
+        <div><h3>Diligence &amp; strategic planning</h3><p>Steady, disciplined building over quick wins (Proverbs 13:11; 21:5; 27:23–24).</p></div>
+        <div><h3>Generational legacy</h3><p>Structures that bless children and grandchildren (Proverbs 13:22; Ecclesiastes 5:19).</p></div>
+        <div><h3>Contentment &amp; right priorities</h3><p>We reject greed and the illusion of control that wealth can bring (Ecclesiastes 5:10; Proverbs 11:28).</p></div>
+      </div></div>
+  </div>
+  <p class="quote">"At Kingdom Arc, every engagement is filtered through this lens: does it honor God, steward wisely, and build righteous legacy?"</p>
+</div></section>
+
+<section class="sec center" style="background:#fff"><div class="in">
+  <div class="kick">Who we serve</div><h2>Built for <em>complexity.</em></h2>
+  <div class="who">
+    <div><h3>Christian ministries &amp; churches</h3><p>Governance, stewardship, multi-site expansion and legacy funds.</p></div>
+    <div><h3>Nonprofits &amp; faith-based organizations</h3><p>Grant strategy, donor stewardship and impact reporting.</p></div>
+    <div><h3>Christian education &amp; seminaries</h3><p>Endowments, scholarships, campus and digital learning.</p></div>
+    <div><h3>Mission agencies</h3><p>Cross-border structuring and sustainable funding models.</p></div>
+    <div><h3>High &amp; ultra-high net worth</h3><p>Preservation, growth and integrated legacy planning.</p></div>
+    <div><h3>Family offices</h3><p>Institutional-grade structuring and generational governance.</p></div>
+    <div><h3>Cross-border participants</h3><p>Global allocation and jurisdiction-aware structures.</p></div>
+    <div><h3>Institutions &amp; corporates</h3><p>Capital solutions beyond traditional banking channels.</p></div>
+  </div>
+</div></section>
+
+<section class="sec dark" id="contact"><div class="in">
+  <div class="center"><div class="kick">Private inquiry</div><h2>Start a <em>confidential conversation.</em></h2>
+  <p class="lead">For qualified family offices, institutional participants, sovereign counterparts and operators with mission-aligned opportunities. Kingdom Arc does not accept or solicit retail participants.</p></div>
+  <div class="contact">
+    <div>
+      <div class="steps" style="grid-template-columns:1fr;margin-top:0">
+        <div><b>01</b><h3>48-hour review</h3><p>A senior member of the office reviews your inquiry within two business days.</p></div>
+        <div><b>02</b><h3>Confidential call</h3><p>If there is alignment, we schedule a private introductory call under mutual confidentiality.</p></div>
+        <div><b>03</b><h3>Mandate scoping</h3><p>Due diligence and scoping begin under an executed NDA and non-circumvention framework.</p></div>
+      </div>
+    </div>
+    <div class="box">
+      <h3>Direct contact</h3>
+      <p>Write with your full name, organization or family office, role, jurisdiction and the nature of your inquiry.</p>
+      <p style="margin:18px 0"><a class="mail" href="mailto:info@kingdomarc.com?subject=Private%20briefing%20request">info@kingdomarc.com</a></p>
+      <p>Bayamón, Puerto Rico, USA</p>
+      <p style="margin-top:22px"><a class="btn solid" href="mailto:info@kingdomarc.com?subject=Private%20briefing%20request">Request a private briefing</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="disc"><div class="in">
+  <p><b style="color:#c9ccd4">Regulatory status.</b> Kingdom Arc Legacy LLC is not a registered investment adviser or broker-dealer and does not provide investment advisory, broker-dealer or fiduciary services to the public. Kingdom Arc Legacy operates strictly as an advisory and consulting firm on a private, relationship-based basis and, where applicable, relies on private offering exemptions available only to eligible accredited participants and qualified institutional counterparties. Prospective counterparties should independently verify any applicable registration or exemption status in their jurisdiction.</p>
+  <p>Any opportunities referenced are offered on a private basis only and are available solely to qualified institutional and accredited participants. Digital assets, including cryptocurrencies and tokenized instruments, are speculative, volatile, and not insured by the FDIC, SIPC or any similar scheme. Content on this website is for informational purposes only and does not constitute financial advice, an offer to sell, or a solicitation of an offer to buy any security or digital asset. All participation involves risk, including the possible loss of principal, and past performance is not indicative of future results.</p>
+</div></section>
+<footer><div class="in">
+  <a class="brand" href="/"><img src="img/legacy-crest-sm.webp" alt=""><div><b>Kingdom Arc</b><small>Legacy · Family Office</small></div></a>
+  <span>Kingdom Arc Legacy LLC © 2026 · <a href="/">Kingdom Arc Ministries</a> · <a href="https://academy.kingdomarc.com" target="_blank" rel="noopener">Academy</a></span>
+</div></footer>
+</body></html>
